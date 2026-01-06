@@ -1,7 +1,7 @@
 """
 Configuration settings for the RAG Agent.
 
-These settings are used by the various RAG tools.
+These settings are used by the various RAG tools and GitHub MCP integration.
 Vertex AI initialization is performed in the package's __init__.py
 """
 
@@ -16,6 +16,9 @@ load_dotenv()
 # Vertex AI settings
 PROJECT_ID = os.environ.get("GOOGLE_CLOUD_PROJECT")
 LOCATION = os.environ.get("GOOGLE_CLOUD_LOCATION")
+
+# GitHub MCP settings
+GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN")
 
 # RAG settings
 DEFAULT_CHUNK_SIZE = 512

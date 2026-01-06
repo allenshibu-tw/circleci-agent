@@ -30,7 +30,7 @@ parent_dir = Path(__file__).parent.parent
 if str(parent_dir) not in sys.path:
     sys.path.insert(0, str(parent_dir))
 
-from circleci_agent import root_agent
+from circleci_bot import root_agent
 from google.adk.agents.invocation_context import InvocationContext, new_invocation_context_id
 from google.adk.agents.run_config import RunConfig
 from google.adk.sessions.in_memory_session_service import InMemorySessionService
