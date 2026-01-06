@@ -1,0 +1,17 @@
+version: 2.1
+jobs:
+  build-and-test:
+    docker:
+      - image: cimg/node:lts
+    steps:
+      - checkout
+      - run:
+          name: Install dependencies
+          command: npm install
+      - run:
+          name: Run tests
+          command: npm test
+workflows:
+  build-test:
+    jobs:
+      - build-and-test
